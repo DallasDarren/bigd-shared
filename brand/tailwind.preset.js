@@ -42,6 +42,11 @@ export default {
           "DEFAULT": "#8b5cf6",
           "on-light": "#7344e3",
           "on-dark": "#a68bff"
+        },
+        "pink": {
+          "DEFAULT": "#f0469a",
+          "on-light": "#c01f72",
+          "on-dark": "#ff6db0"
         }
       },
       "fontFamily": {

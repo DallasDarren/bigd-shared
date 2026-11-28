@@ -50,7 +50,7 @@ export const UI_COLORS = Object.freeze({
   'accent-text': 'var(--bigd-accent-text)',
 })
 
-/** The light (hex + text-safe shades) for a brand app id: bigd | darts | dice | cards | shoebox. */
+/** The light (hex + text-safe shades) for a brand app id: bigd | darts | dice | cards | shoebox | cipher. */
 export function appLight(app = 'bigd') {
   const name = APP_LIGHTS[app]
   if (!name) throw new Error(`bigdPreset: unknown app "${app}" (use ${Object.keys(APP_LIGHTS).join(', ')})`)

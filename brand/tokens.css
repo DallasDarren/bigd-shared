@@ -17,6 +17,7 @@
   --bigd-blue:#3b6cff; --bigd-blue-on-light:#2556e6; --bigd-blue-on-dark:#7b9bff;
   --bigd-amber:#ffb020; --bigd-amber-on-light:#8f5c00; --bigd-amber-on-dark:#ffb020;
   --bigd-violet:#8b5cf6; --bigd-violet-on-light:#7344e3; --bigd-violet-on-dark:#a68bff;
+  --bigd-pink:#f0469a; --bigd-pink-on-light:#c01f72; --bigd-pink-on-dark:#ff6db0;
   --bigd-font-sans:Sora, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --bigd-font-mono:'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
   --bigd-radius-sm:8px;
@@ -59,3 +60,6 @@
 [data-app="shoebox"]{--bigd-accent:var(--bigd-violet);--bigd-accent-text:var(--bigd-violet-on-light);}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) [data-app="shoebox"]{--bigd-accent-text:var(--bigd-violet-on-dark);}}
 :root[data-theme="dark"] [data-app="shoebox"]{--bigd-accent-text:var(--bigd-violet-on-dark);}
+[data-app="cipher"]{--bigd-accent:var(--bigd-pink);--bigd-accent-text:var(--bigd-pink-on-light);}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) [data-app="cipher"]{--bigd-accent-text:var(--bigd-pink-on-dark);}}
+:root[data-theme="dark"] [data-app="cipher"]{--bigd-accent-text:var(--bigd-pink-on-dark);}

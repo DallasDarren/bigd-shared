@@ -1,7 +1,7 @@
 // bigd. tile-D mark — GENERATED from tokens.json by tools/build_kit.py. Do not edit.
 // Rule 1: only the top-right tile is lit, in the app's light. Full house = BigD Pass only.
-export const LIGHTS = {"green": "#00b371", "coral": "#ff5a4e", "blue": "#3b6cff", "amber": "#ffb020", "violet": "#8b5cf6"};
-export const APP_LIGHTS = {"bigd": "green", "darts": "coral", "dice": "blue", "cards": "amber", "shoebox": "violet"};
+export const LIGHTS = {"green": "#00b371", "coral": "#ff5a4e", "blue": "#3b6cff", "amber": "#ffb020", "violet": "#8b5cf6", "pink": "#f0469a"};
+export const APP_LIGHTS = {"bigd": "green", "darts": "coral", "dice": "blue", "cards": "amber", "shoebox": "violet", "cipher": "pink"};
 export const FULL_HOUSE = {"tl": "#3b6cff", "tr": "#00b371", "bl": "#ffb020", "br": "#ff5a4e"};
 const G = {"inset": 16, "tile": 31, "gap": 6, "radius": 6};
 

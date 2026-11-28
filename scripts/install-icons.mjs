@@ -2,7 +2,7 @@
 // Copy one app's icon set from bigd-shared/brand/icons into that app's public/ folder.
 //
 //   node node_modules/bigd-shared/scripts/install-icons.mjs <app> [publicDir=public]
-//   app: bigd (the hub) | darts | dice | cards | shoebox
+//   app: bigd (the hub) | darts | dice | cards | shoebox | cipher
 //
 // Writes (overwrites) these files, which the app commits:
 //   favicon.svg               small-size favicon master, top-right tile in the app's light
